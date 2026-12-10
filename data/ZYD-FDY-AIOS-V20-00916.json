@@ -1,0 +1,37 @@
+{
+  "did": "ZYD-FDY-AIOS-V20-00916",
+  "title": "火斗云智HD-MATH-HIL｜算子→芯片硬件架构映射速查表（宪法归档版）",
+  "archive_path": "/数理-硬件同构档案/V2.5/算子-芯片架构映射速查表.md",
+  "applicable_scope": "原生存量算子+V2.5自主生成异构算子，软硬件同构遵循有限时空论耦合公理",
+  "three_layer_mapping": [
+    {"layer": "L1/L2算子谱系层", "duty": "数学算子定义、空间映射、新生算子生成校验", "controller": "L-AUTO+AutoOperator_Gen（V2.5）"},
+    {"layer": "AIOS编译桥接层", "duty": "算子拆解、算力路由、硬件指令转译", "controller": "L-AUTO-COUPL"},
+    {"layer": "芯片物理架构层", "duty": "PE阵列、流水线、缓存、逻辑通路动态配置", "controller": "硬件自治调度内核"}
+  ],
+  "legacy_operator_classes": [
+    {"category": "谱算子、哈密顿演化、小波变换", "typical": "L5/L9/L28/L41", "rule": "绑定NPU内置硬核，调用即启用专属运算通路", "change": "无架构改动，复用固化硬件核"},
+    {"category": "稠密矩阵、张量代数", "typical": "代数/张量引擎联动算子", "rule": "GPU通用PE阵列负载分配", "change": "片上缓存动态分区"},
+    {"category": "稀疏、随机采样、随机场算子", "typical": "随机场、有限元配套算子", "rule": "CPU多核集群分布式调度", "change": "逻辑资源静态分配"},
+    {"category": "RG重整、变分迭代算子", "typical": "L39/L40", "rule": "混合异构算力分片调度", "change": "动态调节算力时钟域"}
+  ],
+  "v25_new_operator_rules": [
+    {"tag": "高频标准算子", "condition": "连续7日调用频次＞系统阈值", "action": "FPGA即时重布线、NPU闲置PE拼接组建专属运算流水线；动态重组片上数据通路", "long_term": "归档入硬件需求池，下一代ASIC版图新增专属硬件内核"},
+    {"tag": "中频通用算子", "condition": "调用频次中等、计算范式规整", "action": "不改动芯片布线，动态配置寄存器分组与流水线分段", "long_term": "长期观测，达标后纳入硬件备选清单"},
+    {"tag": "低频小众算子", "condition": "调用频次低、形态特异", "action": "完全依托通用PE软件仿真运算", "long_term": "仅留存算子谱系，不触发任何硬件改动"}
+  ],
+  "autostrategy_evolve_links": [
+    {"param": "正则系数、收敛阈值微调", "chip_action": "动态调整计算位宽、误差截断精度"},
+    {"param": "RG粗粒尺度、离散基底切换", "chip_action": "芯片并行分片粒度变更、多级缓存配比重分配"},
+    {"param": "跨引擎任务拆分优化", "chip_action": "多芯片互联拓扑、算力池负载动态迁移"}
+  ],
+  "iron_rules": [
+    "原生L0~L43算子定义不可改，仅硬件运行配置动态变化",
+    "新生算子必须先通过L3全维度误差、公理自洽校验，才可下发硬件配置指令",
+    "芯片架构永久物理改版（ASIC新内核定制）需溯源归档全周期算子使用数据，留档确权",
+    "软硬件双向日志统一存入全域溯源归档库，绑定DID时序索引"
+  ],
+  "lock_state": "Lock=True，宪法归档版永久锁存",
+  "archived_at": "2026-12-11T00:40:00+08:00",
+  "archived_by": "ZONGYUAN-ROOT kernel",
+  "update_state": "MD正文与本JSON元数据一一对应、终版对齐归档"
+}

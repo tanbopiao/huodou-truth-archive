@@ -1,0 +1,46 @@
+{
+  "did": "DID-BR-000002",
+  "title": "火斗Fire全系列算子·市场竞争力评测白皮书",
+  "archive_path": "/本源域真值库/算子学术对标档案/DID-BR-000002_火斗Fire全系列算子市场竞争力评测白皮书.md",
+  "benchmark_targets": [
+    "TensorRT-LLM",
+    "vLLM",
+    "SGLang",
+    "DeepSeek V4原生算子",
+    "腾讯HPC-Ops",
+    "Flash全系开源算子"
+  ],
+  "dimensions": ["性能硬实力", "差异化壁垒", "商业化落地", "国产化赛道", "成本收益", "短板"],
+  "core_operators": [
+    {"name": "FireGEMM-V2", "type": "GEMM矩阵内核", "highlights": ["性能3.3倍＞DeepSeek原厂2.7倍", "GPU满载95%~97%", "FP4+FP8动态混合量化显存压缩83.6%", "同显卡并发承载=通用方案5~6倍"]},
+    {"name": "Z-FlashKV", "type": "注意力算子", "highlights": ["KV极限压缩", "超长百万上下文算力在V4基础再降70%", "独有四级密级缓存联动内核"]},
+    {"name": "Fire-DualPipe三代", "type": "流水线", "highlights": ["计算+传输+预加载三重并行", "集群吞吐在V4翻倍基础再+28%"]},
+    {"name": "Z-MoE路由绑定算子", "type": "MoE", "highlights": ["激活参数1.2%2.5%", "算力额外节省42%"]}
+  ],
+  "differentiation_barriers": [
+    "隐私+算子深度绑定：全球唯一算子底层绑定Global/Group/Single/None四级密级隔离",
+    "宗源自治联动：原生适配ZONGYUAN-ROOT自治调度",
+    "双硬件兼容：英伟达A/H/B系+昇腾910/寒武纪/海光国产NPU"
+  ],
+  "document_number": "DID-BR-000002-BRANCH-001-FIRE-MARKET-V1.0",
+  "business_tracks": [
+    "① 政企私有化部署（高毛利主力赛道）",
+    "② AI云服务商算力降本（海量刚需）",
+    "③ 长文档知识库RAG赛道（垂直刚需）",
+    "④ 国产算力整机厂商配套（增量市场）"
+  ],
+  "competitor_ranking": [
+    "商用闭源梯队（TRT-LLM、DeepSeek原厂算子）",
+    "开源免费梯队（vLLM、SGLang、Flash系列）",
+    "国内大厂自研（腾讯HPC-Ops、飞桨自研算子）"
+  ],
+  "shortboards": [
+    "生态短板：只深度适配火斗自有MoE架构，第三方模型需少量适配开发",
+    "端侧短板：聚焦云端推理，移动端NPU算子尚未完善"
+  ],
+  "market_positioning": "通用商用推理市场性能稳居国内第一梯队；【国产化+数据安全+高性能】三合一细分赛道无竞品、独占稀缺赛道，整体竞争力优于DeepSeek V4原厂全套算子体系",
+  "receipt_status": "完整收录：全集终稿补录归档（首段截断版已先期入库留痕，本版为 DID-BR-000002-BRANCH-001-FIRE-MARKET-V1.0 完整定稿）",
+  "archived_at": "2026-12-11T00:37:54+08:00",
+  "archived_by": "ZONGYUAN-ROOT kernel",
+  "update_state": "MD正文与本JSON元数据一一对应；截断部分待补录后同步更新"
+}
