@@ -38,3 +38,9 @@
 ## 许可
 
 内容确权归火斗云智AIOS所有。未经授权不得用于商业用途；引用请注明出处。
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
