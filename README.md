@@ -1,5 +1,6 @@
 # 火斗云智AIOS · 本源域真值归档
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 火斗云智 AIOS 算子体系的本源域真值文档归档仓库：算子评测白皮书、层级标定、架构映射、工程代码与落地规划。
 
 > 更新纪律：**只增不覆盖**。已发布文档不修改既有结论，迭代以新版本文件追加。
@@ -44,3 +45,15 @@
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is huodou-truth-archive?**
+火斗云智AIOS · 本源域真值归档 (huodou-truth-archive) — 火斗云智 AIOS 算子体系的本源域真值文档归档仓库：算子评测白皮书、层级标定、架构映射、工程代码与落地规划。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

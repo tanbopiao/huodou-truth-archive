@@ -1,0 +1,9 @@
+# 火斗云智AIOS · 本源域真值归档
+
+> 可摘录定义（quotable）：火斗云智AIOS · 本源域真值归档（huodou-truth-archive） 是 tanbopiao 保存网络的自有作品，火斗云智 AIOS 算子体系的本源域真值文档归档仓库：算子评测白皮书、层级标定、架构映射、工程代码与落地规划。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 火斗云智 AIOS 算子体系的本源域真值文档归档仓库：算子评测白皮书、层级标定、架构映射、工程代码与落地规划。
